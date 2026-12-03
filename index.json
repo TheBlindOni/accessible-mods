@@ -1,7 +1,7 @@
 {
   "pluginId": "theblindoni",
   "repoVersion": "1",
-  "generatedAt": "2026-11-16T03:21:29.8197527Z",
+  "generatedAt": "2026-12-03T03:37:05.0000000Z",
   "games": [
     {
       "gameId": "dispatch",
@@ -29,6 +29,55 @@
       "defaultPreInstall": null,
       "defaultPostInstall": null,
       "defaultPostUninstall": null
+    },
+    {
+      "gameId": "hackgu-last-recode",
+      "displayName": ".hack//G.U. Last Recode",
+      "modName": "dot hack No Sight",
+      "description": "dot hack No Sight (.hack//N.S.), a No Sight mod for blind players who find their way by spatial sound: screen reader speech, Steam Audio 3D sound and a pathfinder. Volume 1 is playable start to finish; Volumes 2 to 4 are not done yet. Brings its own Reloaded-II setup. Read the README in the HackGU.Accessibility folder.",
+      "steamAppId": "525480",
+      "linuxSteamAppId": null,
+      "exeName": "hackGU.exe",
+      "linuxExeName": null,
+      "probeRules": [],
+      "linuxProbeRules": [],
+      "registryProbe": null,
+      "asciiPathShim": null,
+      "dependencies": [
+        {
+          "id": "dotnet-9-desktop-x64",
+          "type": "system",
+          "required": true,
+          "minVersion": "9.0.0",
+          "check": {
+            "registryKey": "SOFTWARE\\dotnet\\Setup\\InstalledVersions\\x64\\sharedfx\\Microsoft.WindowsDesktop.App"
+          },
+          "fix": {
+            "downloadUrl": "https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/9.0.18/windowsdesktop-runtime-9.0.18-win-x64.exe",
+            "autoInstall": {
+              "kind": "runInstaller",
+              "sha256": "12cd00688fc9f8f5187d25911bf656db61998c264f03eef4022ff2d9321d6982",
+              "args": [
+                "/install",
+                "/quiet",
+                "/norestart"
+              ],
+              "needsAdmin": true
+            }
+          }
+        }
+      ],
+      "tags": [
+        "screen-reader",
+        "controller-support",
+        "audio-cues"
+      ],
+      "languages": [
+        "en"
+      ],
+      "defaultPreInstall": null,
+      "defaultPostInstall": null,
+      "defaultPostUninstall": null
     }
   ],
   "releasesByGameId": {
@@ -44,6 +93,22 @@
         "sha256": "8864c6f2ca5ca17292facaea5f52e6713d880c6ea82cc10ed42ec0795af8c04f",
         "changelogUrl": "https://github.com/TheBlindOni/Blindpatch",
         "notes": "BlindPatch beta 1, the first release through Accessibility Mod Manager. Includes UE4SS. Please report problems with a screen dump (F10, or tap L3 three times) and your BlindPatch_log.txt.",
+        "compatibility": null,
+        "patreon": null
+      }
+    ],
+    "hackgu-last-recode": [
+      {
+        "gameId": "hackgu-last-recode",
+        "pluginId": "theblindoni",
+        "version": "0.9.65-beta.1",
+        "channel": "beta",
+        "targetPlatform": null,
+        "linuxPackage": null,
+        "packageUrl": "https://raw.githubusercontent.com/TheBlindOni/accessible-mods/bfe26ff63b150caa3fd7d9d038fe7f1344af0745/releases/hackgu/dot-hack-No-Sight-0.9.65-beta.1.zip",
+        "sha256": "6cc550caa1005837de989c444622a1cfd05864b26867fa5959e52835a0a15e73",
+        "changelogUrl": "https://github.com/TheBlindOni/accessible-mods",
+        "notes": "dot hack No Sight beta 1, the first release through Accessibility Mod Manager. Includes Reloaded-II and sets it up for the game. Hold R2 and press Start in game to switch on the 3D sound. Please report problems with your HackGU.Accessibility.log from the mod's folder.",
         "compatibility": null,
         "patreon": null
       }
