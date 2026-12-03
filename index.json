@@ -1,7 +1,7 @@
 {
   "pluginId": "theblindoni",
   "repoVersion": "1",
-  "generatedAt": "2026-12-03T04:11:21.0000000Z",
+  "generatedAt": "2026-12-03T04:15:13.0000000Z",
   "games": [
     {
       "gameId": "dispatch",
@@ -111,14 +111,14 @@
       {
         "gameId": "dispatch",
         "pluginId": "theblindoni",
-        "version": "1.0.0-beta.2",
+        "version": "1.0.0-beta.3",
         "channel": "beta",
         "targetPlatform": null,
         "linuxPackage": null,
-        "packageUrl": "https://raw.githubusercontent.com/TheBlindOni/accessible-mods/0e7c5ab0dc8d1b214deb00ac47334ea10c971041/releases/dispatch/BlindPatch-dispatch-1.0.0-beta.2.zip",
-        "sha256": "8b34b73530d1170ba7d57c5a2868472882f9043a32a8e7e0cef2b603602eac67",
+        "packageUrl": "https://raw.githubusercontent.com/TheBlindOni/accessible-mods/184ea935dc8013ebb59a9fb2ae376463416faee2/releases/dispatch/BlindPatch-dispatch-1.0.0-beta.3.zip",
+        "sha256": "64a70e7c91c43c0d4cb0fa8021c28dbcc76c265905939611929bf08e00cbf4fc",
         "changelogUrl": "https://github.com/TheBlindOni/Blindpatch",
-        "notes": "BlindPatch beta 2. Runs only on the Steam copy of Dispatch. Includes UE4SS. Please report problems with a screen dump (F10, or tap L3 three times) and your BlindPatch_log.txt.",
+        "notes": "BlindPatch beta 3. Runs only on the Steam copy of Dispatch. Includes UE4SS. Please report problems with a screen dump (F10, or tap L3 three times) and your BlindPatch_log.txt.",
         "compatibility": null,
         "patreon": null
       }
@@ -127,14 +127,14 @@
       {
         "gameId": "hackgu-last-recode",
         "pluginId": "theblindoni",
-        "version": "0.9.66-beta.1",
+        "version": "0.9.67-beta.1",
         "channel": "beta",
         "targetPlatform": null,
         "linuxPackage": null,
-        "packageUrl": "https://raw.githubusercontent.com/TheBlindOni/accessible-mods/0e7c5ab0dc8d1b214deb00ac47334ea10c971041/releases/hackgu/dot-hack-No-Sight-0.9.66-beta.1.zip",
-        "sha256": "00ef3c33654a389c865f5690ba9604b491a767ca7e0a7e7406c81986815e959c",
+        "packageUrl": "https://raw.githubusercontent.com/TheBlindOni/accessible-mods/184ea935dc8013ebb59a9fb2ae376463416faee2/releases/hackgu/dot-hack-No-Sight-0.9.67-beta.1.zip",
+        "sha256": "6a4e2e04370b0589b0402e1bf9a885e01dcc5454088305ab6b4944c0bad4f46f",
         "changelogUrl": "https://github.com/TheBlindOni/accessible-mods",
-        "notes": "dot hack No Sight 0.9.66 beta. Runs only on the Steam copy of the game. Includes Reloaded-II and sets it up for the game. Hold R2 and press Start in game to switch on the 3D sound. Please report problems with your HackGU.Accessibility.log from the mod's folder.",
+        "notes": "dot hack No Sight 0.9.67 beta. Runs only on the Steam copy of the game. Includes Reloaded-II and sets it up for the game. Hold R2 and press Start in game to switch on the 3D sound. Please report problems with your HackGU.Accessibility.log from the mod's folder.",
         "compatibility": null,
         "patreon": null
       }
@@ -143,14 +143,14 @@
       {
         "gameId": "fable-anniversary",
         "pluginId": "theblindoni",
-        "version": "0.61.0-beta.1",
+        "version": "0.62.0-beta.1",
         "channel": "beta",
         "targetPlatform": null,
         "linuxPackage": null,
-        "packageUrl": "https://raw.githubusercontent.com/TheBlindOni/accessible-mods/0e7c5ab0dc8d1b214deb00ac47334ea10c971041/releases/fable/Fable-NoSight-0.61.0-beta.1.zip",
-        "sha256": "b7d5edc68a41a48844a7e2bd2fb008f9dcb55fee846bcc9ca923d92f01ed4e56",
+        "packageUrl": "https://raw.githubusercontent.com/TheBlindOni/accessible-mods/184ea935dc8013ebb59a9fb2ae376463416faee2/releases/fable/Fable-NoSight-0.62.0-beta.1.zip",
+        "sha256": "ff701e100a6656046bd170a376260aa88db7790221bd63d1ed0cae90e46543d9",
         "changelogUrl": "https://github.com/TheBlindOni/accessible-mods",
-        "notes": "Fable NoSight 0.61 beta. Runs only on the Steam copy of the game. Mod sounds provided by Amethyst. Settings: hold Create and press R2. Please report problems with FableNoSight_log.txt from Binaries\\Win32.",
+        "notes": "Fable NoSight 0.62 beta. Runs only on the Steam copy of the game. Mod sounds provided by Amethyst. Settings: hold Create and press R2. Please report problems with FableNoSight_log.txt from Binaries\\Win32.",
         "compatibility": null,
         "patreon": null
       }
