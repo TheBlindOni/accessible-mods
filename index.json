@@ -127,14 +127,14 @@
       {
         "gameId": "hackgu-last-recode",
         "pluginId": "theblindoni",
-        "version": "0.9.67-beta.1",
+        "version": "0.9.68-beta.1",
         "channel": "beta",
         "targetPlatform": null,
         "linuxPackage": null,
-        "packageUrl": "https://raw.githubusercontent.com/TheBlindOni/accessible-mods/184ea935dc8013ebb59a9fb2ae376463416faee2/releases/hackgu/dot-hack-No-Sight-0.9.67-beta.1.zip",
-        "sha256": "6a4e2e04370b0589b0402e1bf9a885e01dcc5454088305ab6b4944c0bad4f46f",
+        "packageUrl": "https://raw.githubusercontent.com/TheBlindOni/accessible-mods/f8fe671ad95e09e4d7a0e25ca4990eb6614c3a5c/releases/hackgu/dot-hack-No-Sight-0.9.68-beta.1.zip",
+        "sha256": "d72396b6dfc225308be757c527ca8965988b9604eb1cba167c947b3759f53757",
         "changelogUrl": "https://github.com/TheBlindOni/accessible-mods",
-        "notes": "dot hack No Sight 0.9.67 beta. Runs only on the Steam copy of the game. Includes Reloaded-II and sets it up for the game. Hold R2 and press Start in game to switch on the 3D sound. Please report problems with your HackGU.Accessibility.log from the mod's folder.",
+        "notes": "dot hack No Sight 0.9.68 beta. Runs only on the Steam copy of the game. Includes Reloaded-II and sets it up for the game. Hold R2 and press Start (RT and Menu on Xbox) in game to switch on the 3D sound. Please report problems with your HackGU.Accessibility.log from the mod's folder. Button names follow your controller (PlayStation or Xbox).",
         "compatibility": null,
         "patreon": null
       }
@@ -143,14 +143,14 @@
       {
         "gameId": "fable-anniversary",
         "pluginId": "theblindoni",
-        "version": "0.62.0-beta.1",
+        "version": "0.63.0-beta.1",
         "channel": "beta",
         "targetPlatform": null,
         "linuxPackage": null,
-        "packageUrl": "https://raw.githubusercontent.com/TheBlindOni/accessible-mods/184ea935dc8013ebb59a9fb2ae376463416faee2/releases/fable/Fable-NoSight-0.62.0-beta.1.zip",
-        "sha256": "ff701e100a6656046bd170a376260aa88db7790221bd63d1ed0cae90e46543d9",
+        "packageUrl": "https://raw.githubusercontent.com/TheBlindOni/accessible-mods/f8fe671ad95e09e4d7a0e25ca4990eb6614c3a5c/releases/fable/Fable-NoSight-0.63.0-beta.1.zip",
+        "sha256": "385c94654f277a1bdbde1750e25dbdc720c2d36de9a6df716d0937e920caf7a1",
         "changelogUrl": "https://github.com/TheBlindOni/accessible-mods",
-        "notes": "Fable NoSight 0.62 beta. Runs only on the Steam copy of the game. Mod sounds provided by Amethyst. Settings: hold Create and press R2. Please report problems with FableNoSight_log.txt from Binaries\\Win32.",
+        "notes": "Fable NoSight 0.63 beta. Runs only on the Steam copy of the game. Mod sounds provided by Amethyst. Button names follow your controller (PlayStation or Xbox). Settings: hold Create and press R2 in game (View and RT on Xbox), or main menu, Options, Fable NoSight. Please report problems with FableNoSight_log.txt from Binaries\\Win32.",
         "compatibility": null,
         "patreon": null
       }
