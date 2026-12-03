@@ -1,7 +1,7 @@
 {
   "pluginId": "theblindoni",
   "repoVersion": "1",
-  "generatedAt": "2026-12-03T03:37:05.0000000Z",
+  "generatedAt": "2026-12-03T04:03:28.0000000Z",
   "games": [
     {
       "gameId": "dispatch",
@@ -78,6 +78,32 @@
       "defaultPreInstall": null,
       "defaultPostInstall": null,
       "defaultPostUninstall": null
+    },
+    {
+      "gameId": "fable-anniversary",
+      "displayName": "Fable Anniversary",
+      "modName": "Fable NoSight",
+      "description": "Fable NoSight, a No Sight mod for blind players who find their way by spatial sound: screen reader speech for menus, subtitles and choices, object sounds, a guide beacon, bow aim help and audio descriptions. Test build. Read Fable NoSight Quick Start.txt in Binaries\\Win32.",
+      "steamAppId": "288470",
+      "linuxSteamAppId": null,
+      "exeName": "Binaries/Win32/Fable Anniversary.exe",
+      "linuxExeName": null,
+      "probeRules": [],
+      "linuxProbeRules": [],
+      "registryProbe": null,
+      "asciiPathShim": null,
+      "dependencies": [],
+      "tags": [
+        "screen-reader",
+        "controller-support",
+        "audio-cues"
+      ],
+      "languages": [
+        "en"
+      ],
+      "defaultPreInstall": null,
+      "defaultPostInstall": null,
+      "defaultPostUninstall": null
     }
   ],
   "releasesByGameId": {
@@ -109,6 +135,22 @@
         "sha256": "6cc550caa1005837de989c444622a1cfd05864b26867fa5959e52835a0a15e73",
         "changelogUrl": "https://github.com/TheBlindOni/accessible-mods",
         "notes": "dot hack No Sight beta 1, the first release through Accessibility Mod Manager. Includes Reloaded-II and sets it up for the game. Hold R2 and press Start in game to switch on the 3D sound. Please report problems with your HackGU.Accessibility.log from the mod's folder.",
+        "compatibility": null,
+        "patreon": null
+      }
+    ],
+    "fable-anniversary": [
+      {
+        "gameId": "fable-anniversary",
+        "pluginId": "theblindoni",
+        "version": "0.60.0-beta.1",
+        "channel": "beta",
+        "targetPlatform": null,
+        "linuxPackage": null,
+        "packageUrl": "https://raw.githubusercontent.com/TheBlindOni/accessible-mods/1a0b908e664788d6c5c67d8e08652f744c922871/releases/fable/Fable-NoSight-0.60.0-beta.1.zip",
+        "sha256": "79b6ebc89301a8004c2259f319ecb83ab399ef5bfb58d576fe59abe35a50c2ed",
+        "changelogUrl": "https://github.com/TheBlindOni/accessible-mods",
+        "notes": "Fable NoSight beta 1, the first release through Accessibility Mod Manager. Mod sounds provided by Amethyst. Settings: hold Create and press R2. Please report problems with FableNoSight_log.txt from Binaries\\Win32.",
         "compatibility": null,
         "patreon": null
       }
