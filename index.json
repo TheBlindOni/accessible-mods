@@ -111,14 +111,14 @@
       {
         "gameId": "dispatch",
         "pluginId": "theblindoni",
-        "version": "1.0.0-beta.3",
+        "version": "1.0.0-beta.4",
         "channel": "beta",
         "targetPlatform": null,
         "linuxPackage": null,
-        "packageUrl": "https://raw.githubusercontent.com/TheBlindOni/accessible-mods/184ea935dc8013ebb59a9fb2ae376463416faee2/releases/dispatch/BlindPatch-dispatch-1.0.0-beta.3.zip",
-        "sha256": "64a70e7c91c43c0d4cb0fa8021c28dbcc76c265905939611929bf08e00cbf4fc",
+        "packageUrl": "https://raw.githubusercontent.com/TheBlindOni/accessible-mods/8c454c31a1696db3e4c23fe8dfa1ce8ffa972746/releases/dispatch/BlindPatch-dispatch-1.0.0-beta.4.zip",
+        "sha256": "fc6071c46c2186ca5d8ecf12e466dd6182345ef5ab761e5b6e38c24d2fa32d58",
         "changelogUrl": "https://github.com/TheBlindOni/Blindpatch",
-        "notes": "BlindPatch beta 3. Runs only on the Steam copy of Dispatch. Includes UE4SS. Please report problems with a screen dump (F10, or tap L3 three times) and your BlindPatch_log.txt.",
+        "notes": "BlindPatch beta 4. Button names follow your controller (PlayStation or Xbox). Runs only on the Steam copy of Dispatch. Includes UE4SS. Please report problems with a screen dump (F10, or tap L3 three times) and your BlindPatch_log.txt.",
         "compatibility": null,
         "patreon": null
       }
