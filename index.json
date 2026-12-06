@@ -1,7 +1,7 @@
 {
   "pluginId": "theblindoni",
   "repoVersion": "1",
-  "generatedAt": "2026-12-06T05:34:54.0000000Z",
+  "generatedAt": "2026-12-06T07:50:17.0000000Z",
   "games": [
     {
       "gameId": "dispatch",
@@ -192,6 +192,20 @@
         "sha256": "532d4907bb760690126441c3c431a23db6385a6ec1b7321ad49cdbfa7f035715",
         "changelogUrl": "https://github.com/TheBlindOni/accessible-mods",
         "notes": "Dudes NoSight beta 0.1. Runs only on the Steam copy of the game. Turn Steam Input off for How Many Dudes first (game Properties, Controller, Disable Steam Input). D-pad moves, Cross presses, Circle goes back, Triangle repeats. Hold L2 or R2 in a fight for items. Xbox controllers are untested. Please report problems with DudesNoSight_log.txt from the game folder.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "how-many-dudes",
+        "pluginId": "theblindoni",
+        "version": "0.2.0-beta.1",
+        "channel": "beta",
+        "targetPlatform": null,
+        "linuxPackage": null,
+        "packageUrl": "https://raw.githubusercontent.com/TheBlindOni/accessible-mods/dc79aa3ffe3768b590dc868c9852c89b1b28d06c/releases/how-many-dudes/Dudes-NoSight-0.2.0-beta.1.zip",
+        "sha256": "b9c68a040427b5a57f9779d19e19e566013a6e3da97666edd1a0a53c1edbd83f",
+        "changelogUrl": "https://github.com/TheBlindOni/accessible-mods",
+        "notes": "Dudes NoSight beta 0.2. Runs only on the Steam copy of the game. Turn Steam Input off for How Many Dudes first (game Properties, Controller, Disable Steam Input). New: Claim Reward works on the first press, setting values, upgrade levels and prices are read, and panels like the Emperor's victory speech are read when they open. D-pad moves, Cross presses, Circle goes back, Triangle repeats. Hold L2 or R2 in a fight for items. Xbox controllers are untested. Please report problems with DudesNoSight_log.txt from the game folder.",
         "compatibility": null,
         "patreon": null
       }
