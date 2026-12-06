@@ -1,7 +1,7 @@
 {
   "pluginId": "theblindoni",
   "repoVersion": "1",
-  "generatedAt": "2026-12-03T04:15:13.0000000Z",
+  "generatedAt": "2026-12-06T05:34:54.0000000Z",
   "games": [
     {
       "gameId": "dispatch",
@@ -104,6 +104,31 @@
       "defaultPreInstall": null,
       "defaultPostInstall": null,
       "defaultPostUninstall": null
+    },
+    {
+      "gameId": "how-many-dudes",
+      "displayName": "How Many Dudes?",
+      "modName": "Dudes NoSight",
+      "description": "Dudes NoSight, a blind accessibility mod for How Many Dudes?: screen reader speech for every menu, pop-up, flyer, relic and fight, played with a PS5 controller (Xbox untested). Steam Input must be off for the game. Beta. Read Dudes NoSight Quick Start.txt in the game folder.",
+      "steamAppId": "3934270",
+      "linuxSteamAppId": null,
+      "exeName": "HowManyDudes.exe",
+      "linuxExeName": null,
+      "probeRules": [],
+      "linuxProbeRules": [],
+      "registryProbe": null,
+      "asciiPathShim": null,
+      "dependencies": [],
+      "tags": [
+        "screen-reader",
+        "controller-support"
+      ],
+      "languages": [
+        "en"
+      ],
+      "defaultPreInstall": null,
+      "defaultPostInstall": null,
+      "defaultPostUninstall": null
     }
   ],
   "releasesByGameId": {
@@ -151,6 +176,22 @@
         "sha256": "385c94654f277a1bdbde1750e25dbdc720c2d36de9a6df716d0937e920caf7a1",
         "changelogUrl": "https://github.com/TheBlindOni/accessible-mods",
         "notes": "Fable NoSight 0.63 beta. Runs only on the Steam copy of the game. Mod sounds provided by Amethyst. Button names follow your controller (PlayStation or Xbox). Settings: hold Create and press R2 in game (View and RT on Xbox), or main menu, Options, Fable NoSight. Please report problems with FableNoSight_log.txt from Binaries\\Win32.",
+        "compatibility": null,
+        "patreon": null
+      }
+    ],
+    "how-many-dudes": [
+      {
+        "gameId": "how-many-dudes",
+        "pluginId": "theblindoni",
+        "version": "0.1.0-beta.1",
+        "channel": "beta",
+        "targetPlatform": null,
+        "linuxPackage": null,
+        "packageUrl": "https://raw.githubusercontent.com/TheBlindOni/accessible-mods/bdbe865589b084f88cd7f46e2a664a2d023d957d/releases/how-many-dudes/Dudes-NoSight-0.1.0-beta.1.zip",
+        "sha256": "532d4907bb760690126441c3c431a23db6385a6ec1b7321ad49cdbfa7f035715",
+        "changelogUrl": "https://github.com/TheBlindOni/accessible-mods",
+        "notes": "Dudes NoSight beta 0.1. Runs only on the Steam copy of the game. Turn Steam Input off for How Many Dudes first (game Properties, Controller, Disable Steam Input). D-pad moves, Cross presses, Circle goes back, Triangle repeats. Hold L2 or R2 in a fight for items. Xbox controllers are untested. Please report problems with DudesNoSight_log.txt from the game folder.",
         "compatibility": null,
         "patreon": null
       }
