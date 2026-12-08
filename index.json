@@ -1,7 +1,7 @@
 {
   "pluginId": "theblindoni",
   "repoVersion": "1",
-  "generatedAt": "2026-12-08T20:35:00.0000000Z",
+  "generatedAt": "2026-12-08T22:10:00.0000000Z",
   "games": [
     {
       "gameId": "dispatch",
@@ -129,6 +129,32 @@
       "defaultPreInstall": null,
       "defaultPostInstall": null,
       "defaultPostUninstall": null
+    },
+    {
+      "gameId": "we-steal-from-old-people",
+      "displayName": "We Steal From Old People: The Game!",
+      "modName": "We Steal From Old People NoSight",
+      "description": "We Steal From Old People NoSight, a No Sight mod for blind players who find their way by spatial sound: screen reader speech for menus, the lair stations, recipes and pop-ups, 3D sounds for the truck, old people, goon pieces, pickups and enemies, a scan and beacon, and settings in the game's own menu. This beta is more beta than that one guy we all know. The game's developers have talked about putting some of this in the game, but they're very busy, so I'm putting out what I have, just so the blind can enjoy stealing from old people too. Read We Steal From Old People NoSight Quick Start.txt in the game folder.",
+      "steamAppId": "5051080",
+      "linuxSteamAppId": null,
+      "exeName": "WeStealFromOldPeople.exe",
+      "linuxExeName": null,
+      "probeRules": [],
+      "linuxProbeRules": [],
+      "registryProbe": null,
+      "asciiPathShim": null,
+      "dependencies": [],
+      "tags": [
+        "screen-reader",
+        "controller-support",
+        "audio-cues"
+      ],
+      "languages": [
+        "en"
+      ],
+      "defaultPreInstall": null,
+      "defaultPostInstall": null,
+      "defaultPostUninstall": null
     }
   ],
   "releasesByGameId": {
@@ -248,6 +274,22 @@
         "sha256": "ae028458e8be4239ab771fd96058bd1b728b58b86983ea6d48881746a5710613",
         "changelogUrl": "https://github.com/TheBlindOni/accessible-mods",
         "notes": "Dudes NoSight beta 0.3. Runs only on the Steam copy of the game. Turn Steam Input off for How Many Dudes first (game Properties, Controller, Disable Steam Input). New: works on TVs and other screen sizes; the mod checks where the game sees the mouse and corrects itself. D-pad moves, Cross presses, Circle goes back, Triangle repeats. Hold L2 or R2 in a fight for items. Xbox controllers are untested. Please report problems with DudesNoSight_log.txt from the game folder. New guide: same instructions, with its own feel.",
+        "compatibility": null,
+        "patreon": null
+      }
+    ],
+    "we-steal-from-old-people": [
+      {
+        "gameId": "we-steal-from-old-people",
+        "pluginId": "theblindoni",
+        "version": "0.1.0-beta.1",
+        "channel": "beta",
+        "targetPlatform": null,
+        "linuxPackage": null,
+        "packageUrl": "https://raw.githubusercontent.com/TheBlindOni/accessible-mods/54e755463bcfd8ba3b6f77b18e083ae184645d10/releases/we-steal-from-old-people/We-Steal-From-Old-People-NoSight-0.1.0-beta.1.zip",
+        "sha256": "51dd84fdce3566b00642b7d1ef433f0138fefdf5caa82eb0de9592419ed0397e",
+        "changelogUrl": "https://github.com/TheBlindOni/accessible-mods",
+        "notes": "We Steal From Old People NoSight beta 0.1 (build 0.34). Runs only on the Steam copy of the game. Settings are at the bottom of the game's Settings, Game tab, or anywhere with Create + D-pad left. D-pad up scans, D-pad down turns the beacon on, tap Create to walk to what you picked. Use headphones. Xbox controllers are untested. Please report problems with blind_mod_log.txt from %APPDATA%\\WeStealFromOldPeople.",
         "compatibility": null,
         "patreon": null
       }
