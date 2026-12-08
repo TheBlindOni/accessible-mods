@@ -1,7 +1,7 @@
 {
   "pluginId": "theblindoni",
   "repoVersion": "1",
-  "generatedAt": "2026-12-08T22:10:00.0000000Z",
+  "generatedAt": "2026-12-08T22:25:00.0000000Z",
   "games": [
     {
       "gameId": "dispatch",
@@ -290,6 +290,20 @@
         "sha256": "51dd84fdce3566b00642b7d1ef433f0138fefdf5caa82eb0de9592419ed0397e",
         "changelogUrl": "https://github.com/TheBlindOni/accessible-mods",
         "notes": "We Steal From Old People NoSight beta 0.1 (build 0.34). Runs only on the Steam copy of the game. Settings are at the bottom of the game's Settings, Game tab, or anywhere with Create + D-pad left. D-pad up scans, D-pad down turns the beacon on, tap Create to walk to what you picked. Use headphones. Xbox controllers are untested. Please report problems with blind_mod_log.txt from %APPDATA%\\WeStealFromOldPeople.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "we-steal-from-old-people",
+        "pluginId": "theblindoni",
+        "version": "0.1.0-beta.2",
+        "channel": "beta",
+        "targetPlatform": null,
+        "linuxPackage": null,
+        "packageUrl": "https://raw.githubusercontent.com/TheBlindOni/accessible-mods/15bcf9b1afe79ce62c104bf869d71980d3d5dfec/releases/we-steal-from-old-people/We-Steal-From-Old-People-NoSight-0.1.0-beta.2.zip",
+        "sha256": "b5610ef877178949a497ac47578a2aba3def35e71ecc7fdf7f24cc82cd0aaeb1",
+        "changelogUrl": "https://github.com/TheBlindOni/accessible-mods",
+        "notes": "We Steal From Old People NoSight beta 0.1 (build 0.35). Runs only on the Steam copy of the game. Settings are at the bottom of the game's Settings, Game tab, or anywhere with Create + D-pad left. D-pad up scans, D-pad down turns the beacon on, tap Create to walk to what you picked. Each sound has its own volume in the settings, for a custom stealing experience. Use headphones. Xbox controllers are untested. Please report problems with blind_mod_log.txt from %APPDATA%\\WeStealFromOldPeople.",
         "compatibility": null,
         "patreon": null
       }
