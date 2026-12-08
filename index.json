@@ -1,7 +1,7 @@
 {
   "pluginId": "theblindoni",
   "repoVersion": "1",
-  "generatedAt": "2026-12-06T22:50:19.0000000Z",
+  "generatedAt": "2026-12-08T20:10:00.0000000Z",
   "games": [
     {
       "gameId": "dispatch",
@@ -206,6 +206,20 @@
         "sha256": "b9c68a040427b5a57f9779d19e19e566013a6e3da97666edd1a0a53c1edbd83f",
         "changelogUrl": "https://github.com/TheBlindOni/accessible-mods",
         "notes": "Dudes NoSight beta 0.2. Runs only on the Steam copy of the game. Turn Steam Input off for How Many Dudes first (game Properties, Controller, Disable Steam Input). New: Claim Reward works on the first press, setting values, upgrade levels and prices are read, and panels like the Emperor's victory speech are read when they open. D-pad moves, Cross presses, Circle goes back, Triangle repeats. Hold L2 or R2 in a fight for items. Xbox controllers are untested. Please report problems with DudesNoSight_log.txt from the game folder.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "how-many-dudes",
+        "pluginId": "theblindoni",
+        "version": "0.3.0-beta.1",
+        "channel": "beta",
+        "targetPlatform": null,
+        "linuxPackage": null,
+        "packageUrl": "https://raw.githubusercontent.com/TheBlindOni/accessible-mods/942ce2604ec51e538a9b6b7d00db7d08917b4b60/releases/how-many-dudes/Dudes-NoSight-0.3.0-beta.1.zip",
+        "sha256": "b9a08edd8c24bfffab1f7b582ca31b4b26caf7b53974cfbca6f9976425d4d319",
+        "changelogUrl": "https://github.com/TheBlindOni/accessible-mods",
+        "notes": "Dudes NoSight beta 0.3. Runs only on the Steam copy of the game. Turn Steam Input off for How Many Dudes first (game Properties, Controller, Disable Steam Input). New: works on TVs and other screen sizes; the mod checks where the game sees the mouse and corrects itself. D-pad moves, Cross presses, Circle goes back, Triangle repeats. Hold L2 or R2 in a fight for items. Xbox controllers are untested. Please report problems with DudesNoSight_log.txt from the game folder.",
         "compatibility": null,
         "patreon": null
       }
